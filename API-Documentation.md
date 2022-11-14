@@ -1,7 +1,5 @@
 [⇦ Return Home](https://github.com/Risclover/API-project/wiki/Home)
 
-# `AirBnBeezy`
-
 ## Table of Contents
 - [API Documentation](#api-documentation)
   - [currentUser](#currentuser)

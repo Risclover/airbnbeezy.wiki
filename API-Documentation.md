@@ -10,7 +10,7 @@
 
 # currentUser
 
-([Back to Top ^](#airbnbeezy))
+([Back to Top ^](#table-of-contents))
 
 <details>
 <summary style="font-size: 18px; font-weight: 500">Get the current user: <code>GET /api/session</code></summary><br>
@@ -175,7 +175,7 @@ Body:
 
 # Spots
 
-([Back to Top ^](#airbnbeezy))
+([Back to Top ^](#table-of-contents))
 
 <details>
 <summary style="font-size: 18px; font-weight: 500">Get all spots: <code>GET /api/spots</code></summary><br>
@@ -522,7 +522,7 @@ Body:
 
 # Reviews
 
-([Back to Top ^](#airbnbeezy))
+([Back to Top ^](#table-of-contents))
 
 <details>
 <summary style="font-size: 18px; font-weight: 500">Get all Reviews of the Current User: <code>GET /api/reviews/current</code></summary><br>
@@ -833,7 +833,7 @@ Body:
 
 # Bookings
 
-([Back to Top ^](#airbnbeezy))
+([Back to Top ^](#table-of-contents))
 
 <details>
 <summary style="font-size: 18px; font-weight: 500">Get all of the Current User's Bookings: <code>GET /api/bookings/current</code></summary><br>
@@ -1136,7 +1136,7 @@ Body:
 
 # Images
 
-([Back to Top ^](#airbnbeezy))
+([Back to Top ^](#table-of-contents))
 
 <details>
 <summary style="font-size: 18px; font-weight: 500">Delete a Spot Image: <code>DELETE /api/spot-images/:imageId</code></summary><br>

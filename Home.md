@@ -1,13 +1,13 @@
 # Welcome to the API-project wiki!
 
-### API Documentation
+## API Documentation
 API routes used to interact with the database.
 
-### Database Sche,a
+## Database Sche,a
 Schema of the SQLite3 database.
 
-### Feature List
+## Feature List
 Details on the app features.
 
-### Redux Store Shape
+## Redux Store Shape
 Pseudocode for the Redux store shape.

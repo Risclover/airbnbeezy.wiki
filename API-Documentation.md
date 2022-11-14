@@ -1,6 +1,6 @@
 [⇦ Return Home](https://github.com/Risclover/API-project/wiki/Home)
 
-## Table of Contents
+# Table of Contents
 - [API Documentation](#api-documentation)
   - [currentUser](#currentuser)
   - [Spots](#spots)
@@ -8,7 +8,7 @@
   - [Bookings](#bookings)
   - [Images](#images)
 
-## currentUser
+# currentUser
 
 ([Back to Top ^](#airbnbeezy))
 
@@ -173,7 +173,7 @@ Body:
 
 </details>
 
-## Spots
+# Spots
 
 ([Back to Top ^](#airbnbeezy))
 
@@ -520,7 +520,7 @@ Body:
 
 </details>
 
-## Reviews
+# Reviews
 
 ([Back to Top ^](#airbnbeezy))
 
@@ -831,7 +831,7 @@ Body:
 
 </details>
 
-## Bookings
+# Bookings
 
 ([Back to Top ^](#airbnbeezy))
 
@@ -1134,7 +1134,7 @@ Body:
 
 </details>
 
-## Images
+# Images
 
 ([Back to Top ^](#airbnbeezy))
 
